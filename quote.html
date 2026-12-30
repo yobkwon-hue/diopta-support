@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>디옵터 (Diopta) — 맞춤 렌즈 설계 · 견적 안내표</title>
+  <style>
+    :root {
+      --bg: #F4F3EE;
+      --card: #FFFFFF;
+      --pad: #F7F6F2;
+      --brand: #132A22;
+      --cta: #1E4D3E;
+      --ink: #1D2622;
+      --body: #45524C;
+      --muted: #66706A;
+      --sage: #E6F1EC;
+      --sage-ink: #164A39;
+      --sage-ring: rgba(30, 77, 62, 0.26);
+      --brass: #7A5A2B;
+      --brass-soft: #F5EFE3;
+      --line: rgba(27, 54, 45, 0.10);
+      --line-strong: rgba(27, 54, 45, 0.18);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 0 0 44px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+    }
+    .tnum { font-variant-numeric: tabular-nums; }
+    .hero-band {
+      background: var(--brand);
+      color: #F6F4EE;
+      padding: 24px 20px 26px;
+    }
+    .hero-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: rgba(246, 244, 238, 0.66);
+      margin-bottom: 5px;
+    }
+    .store-title {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.28;
+      word-break: keep-all;
+    }
+    .client-meta {
+      margin-top: 6px;
+      font-size: 13.5px;
+      color: rgba(246, 244, 238, 0.84);
+    }
+    .emblem {
+      flex-shrink: 0;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 700;
+      color: #F6F4EE;
+    }
+    .container {
+      max-width: 540px;
+      margin: -12px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 18px 18px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 24px rgba(19, 42, 34, 0.045);
+    }
+    .card.is-featured {
+      border: 1.5px solid var(--cta);
+    }
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .sec-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: -0.005em;
+    }
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: var(--sage);
+      color: var(--sage-ink);
+    }
+    .pill-badge.brass {
+      background: var(--brass-soft);
+      color: var(--brass);
+    }
+    .rx-box {
+      background: var(--pad);
+      border-radius: 13px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .rx-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .rx-eye-tag {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--cta);
+      min-width: 58px;
+    }
+    .spec-list {
+      display: flex;
+      flex-direction: column;
+      margin-top: 10px;
+    }
+    .spec-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .spec-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .spec-k {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+    .spec-v {
+      color: var(--ink);
+      font-weight: 600;
+      text-align: right;
+      word-break: keep-all;
+    }
+    .hero-spec-name {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      margin: 2px 0 4px;
+    }
+    .hero-coating {
+      font-size: 13.5px;
+      color: var(--body);
+      margin-bottom: 12px;
+    }
+    .price-strip {
+      margin-top: 12px;
+      padding-top: 13px;
+      border-top: 1px solid var(--line-strong);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .price-lbl {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--body);
+    }
+    .price-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--cta);
+      letter-spacing: -0.02em;
+    }
+    .tier-compare-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tier-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: var(--pad);
+      border: 1px solid transparent;
+    }
+    .tier-item.is-selected {
+      background: var(--sage);
+      border-color: var(--sage-ring);
+    }
+    .tier-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .tier-badge-line {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .tier-item.is-selected .tier-badge-line {
+      color: var(--sage-ink);
+    }
+    .tier-spec-line {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: keep-all;
+    }
+    .tier-price-line {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .tier-item.is-selected .tier-price-line {
+      color: var(--sage-ink);
+    }
+    .action-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+    .action-grid.single {
+      grid-template-columns: 1fr;
+    }
+    .act-btn {
+      appearance: none;
+      border: none;
+      height: 46px;
+      padding: 0 14px;
+      border-radius: 13px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      font-family: inherit;
+    }
+    .act-btn.primary {
+      background: var(--cta);
+      color: #F7F6F2;
+    }
+    .act-btn.secondary {
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+    }
+    .store-note {
+      font-size: 13px;
+      color: var(--body);
+      background: var(--pad);
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-top: 10px;
+      word-break: keep-all;
+    }
+    .disclaimer {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.55;
+      padding: 4px 4px 0;
+      word-break: keep-all;
+    }
+    .privacy-pill {
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: var(--sage-ink);
+      font-weight: 600;
+    }
+    .empty-box {
+      text-align: center;
+      padding: 32px 20px;
+    }
+    .empty-box h2 {
+      margin: 0 0 8px;
+      font-size: 19px;
+    }
+    .empty-box p {
+      margin: 0 0 18px;
+      font-size: 14px;
+      color: var(--body);
+      word-break: keep-all;
+    }
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(19, 42, 34, 0.94);
+      color: #F6F4EE;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 100;
+      white-space: nowrap;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="hero-band">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">DIOPTA · LENS DESIGN BRIEFING</div>
+        <h1 id="hdrStoreName" class="store-title">디옵터 맞춤 렌즈 설계표</h1>
+        <div id="hdrClientMeta" class="client-meta tnum">안경원 광학 시뮬레이션 브리핑</div>
+      </div>
+      <div class="emblem" aria-hidden="true">d°</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Empty / Direct Visit Fallback -->
+    <section id="emptyStateCard" class="card empty-box hidden">
+      <h2>스캔된 렌즈 설계 데이터가 없습니다</h2>
+      <p>안경원 상담 아이패드의 <strong>[맞춤 3단 견적 &gt; QR 견적표]</strong> 화면을 스마트폰 기본 카메라로 비추면 고객님 전용 렌즈 설계표가 즉시 열립니다.</p>
+      <button type="button" id="loadSampleBtn" class="act-btn primary" style="width:100%;">샘플 렌즈 설계표 미리보기</button>
+    </section>
+
+    <!-- Main Content Wrap -->
+    <div id="quoteContentWrap" style="display:flex;flex-direction:column;gap:13px;">
+      <!-- Action Buttons (Save Image & Call Store) -->
+      <div id="topActionGrid" class="action-grid single">
+        <a id="callStoreBtn" href="#" class="act-btn primary hidden">
+          <span>매장 전화 문의</span>
+        </a>
+        <button type="button" id="saveImageBtn" class="act-btn secondary">
+          <span>설계표 이미지 저장</span>
+        </button>
+      </div>
+
+      <!-- Featured Selected Lens Package -->
+      <section class="card is-featured">
+        <div class="sec-head">
+          <h2 class="sec-title">상담 선택 렌즈 설계</h2>
+          <span id="pkgBadgeEl" class="pill-badge">맞춤 권장 설계</span>
+        </div>
+        <div id="pkgSpecEl" class="hero-spec-name">1.67 비구면</div>
+        <div id="pkgCoatEl" class="hero-coating">블루라이트 차단 · 기본 멀티 발수</div>
+
+        <div class="spec-list">
+          <div id="pkgMetricRow" class="spec-row">
+            <span class="spec-k">두께 · 무게 설계</span>
+            <span id="pkgMetricEl" class="spec-v tnum">1.56 기본 대비 약 28% 슬림</span>
+          </div>
+        </div>
+
+        <div class="price-strip">
+          <span class="price-lbl">안내 견적</span>
+          <span id="pkgPriceEl" class="price-val tnum">128,000원</span>
+        </div>
+
+        <div id="storeContactBox" class="store-note hidden"></div>
+      </section>
+
+      <!-- 3-Tier Comparison (When Available) -->
+      <section id="tierCompareCard" class="card hidden">
+        <div class="sec-head">
+          <h2 class="sec-title">등급별 렌즈 설계 · 견적 비교</h2>
+          <span class="pill-badge brass">가족 상의용 요약</span>
+        </div>
+        <div id="tierCompareList" class="tier-compare-list"></div>
+      </section>
+
+      <!-- Prescription & Frame Specs -->
+      <section class="card">
+        <div class="sec-head">
+          <h2 class="sec-title">처방 도수 · 안경테 계측 규격</h2>
+          <span id="rxModeBadge" class="pill-badge">양안 처방</span>
+        </div>
+        <div id="rxLinesBox" class="rx-box"></div>
+        <div id="frameSpecList" class="spec-list"></div>
+      </section>
+
+      <div class="disclaimer">
+        <div>※ 본 결과는 표준 생지 기준 비교 시뮬레이션이며, 프레임·림 홈 및 소재 가공방식(산각·면치기), 상용시선에 따른 초점 위치, 브랜드별 제품 설계에 따라 실제 결과는 달라질 수 있습니다.</div>
+        <div class="privacy-pill">개인정보 보호: 이 설계표는 외부 서버에 전송·저장되지 않으며 스캔하신 스마트폰 내부에서만 열립니다.</div>
+      </div>
+    </div>
+  </main>
+
+  <div id="toastEl" class="toast" role="status" aria-live="polite">설계표 이미지를 저장했습니다</div>
+
+  <script>
+    (function () {
+      var activePayload = null;
+
+      function showToast(msg) {
+        var el = document.getElementById('toastEl');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(function () { el.classList.remove('show'); }, 2200);
+      }
+
+      function decodeBase64UrlUTF8(b64url) {
+        var b64 = b64url.replace(/-/g, '+').replace(/_/g, '/');
+        while (b64.length % 4 !== 0) b64 += '=';
+        var bin = atob(b64);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return new TextDecoder('utf-8').decode(bytes);
+      }
+
+      function expandCompactPayload(parsed) {
+        if (Array.isArray(parsed) && parsed[0] === 2) {
+          var tierBadges = ['실속 기본 설계', '매장 권장 설계', '프리미엄 상위 설계'];
+          var hasProg = Array.isArray(parsed[8]) && Number(parsed[8][0]) >= 0.75;
+          if (hasProg) tierBadges = ['실속 입문형 누진', '매장 권장 와이드 누진', '프리미엄 개인맞춤 누진'];
+          return {
+            v: 2,
+            sn: parsed[1] || '',
+            sc: parsed[2] || '',
+            cn: parsed[3] || '',
+            dt: parsed[4] || '',
+            sp: parsed[5] ? 1 : 0,
+            od: parsed[6] || [0, 0, 180],
+            os: parsed[7] || null,
+            ad: hasProg ? parsed[8][0] : 0,
+            cr: hasProg ? parsed[8][1] : 0,
+            fr: parsed[9] || '',
+            pd: parsed[10] || 64,
+            oh: parsed[11] || null,
+            bg: parsed[12] || '상담 선택 설계',
+            ls: parsed[13] || '',
+            ct: parsed[14] || '',
+            mt: parsed[15] || '',
+            pr: Math.round(Number(parsed[16] || 0) * 100),
+            t3: Array.isArray(parsed[17]) ? parsed[17].map(function (r) {
+              var idx = Number(r[0]) || 0;
+              return [tierBadges[idx] || ('설계 ' + (idx + 1) + '안'), r[1] || '', Math.round(Number(r[2] || 0) * 100), Boolean(r[3])];
+            }) : null
+          };
+        }
+        return parsed;
+      }
+
+      function fmtSignedD(v) {
+        var n = Number(v) || 0;
+        if (Math.abs(n) < 0.005) return '0.00';
+        return (n > 0 ? '+' : '') + n.toFixed(2);
+      }
+
+      function fmtEyeTuple(arr) {
+        if (!Array.isArray(arr) || arr.length < 2) return '0.00 D';
+        var s = Number(arr[0]) || 0;
+        var c = Number(arr[1]) || 0;
+        var ax = Math.round(Number(arr[2]) || 180);
+        if (Math.abs(c) < 0.01) return 'SPH ' + fmtSignedD(s) + ' D';
+        return 'SPH ' + fmtSignedD(s) + '  CYL ' + fmtSignedD(c) + '  AX ' + ax + '°';
+      }
+
+      function fmtKRW(n) {
+        var val = Math.round(Number(n) || 0);
+        return val.toLocaleString('ko-KR') + '원';
+      }
+
+      function extractPhoneDigits(text) {
+        if (!text) return '';
+        var m = String(text).match(/(0\d{1,2}[-\s.]?\d{3,4}[-\s.]?\d{4}|1\d{3}[-\s.]?\d{4})/);
+        return m ? m[1].replace(/[^\d]/g, '') : '';
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderPayload(d) {
+        activePayload = d;
+        document.getElementById('emptyStateCard').classList.add('hidden');
+        document.getElementById('quoteContentWrap').classList.remove('hidden');
+
+        var storeName = (d.sn && String(d.sn).trim()) ? String(d.sn).trim() : '디옵터 맞춤 렌즈 설계표';
+        document.getElementById('hdrStoreName').textContent = storeName;
+        document.title = storeName + ' — 렌즈 설계 · 견적 안내표';
+
+        var clientPart = (d.cn && String(d.cn).trim()) ? (String(d.cn).trim() + ' 고객님') : '방문 고객님';
+        var datePart = d.dt || '';
+        document.getElementById('hdrClientMeta').textContent = datePart ? (clientPart + ' · ' + datePart) : clientPart;
+
+        document.getElementById('pkgBadgeEl').textContent = d.bg || '상담 선택 설계';
+        document.getElementById('pkgSpecEl').textContent = d.ls || '1.67 비구면';
+        document.getElementById('pkgCoatEl').textContent = d.ct || 'UV차단 · 기본 멀티 발수';
+        document.getElementById('pkgMetricEl').textContent = d.mt || '표준 슬림 광학 설계';
+        document.getElementById('pkgPriceEl').textContent = fmtKRW(d.pr || 0);
+
+        var scBox = document.getElementById('storeContactBox');
+        var callBtn = document.getElementById('callStoreBtn');
+        var actGrid = document.getElementById('topActionGrid');
+        var saveBtn = document.getElementById('saveImageBtn');
+        if (d.sc && String(d.sc).trim()) {
+          scBox.textContent = '매장 안내: ' + String(d.sc).trim();
+          scBox.classList.remove('hidden');
+          var tel = extractPhoneDigits(d.sc);
+          if (tel) {
+            callBtn.href = 'tel:' + tel;
+            callBtn.classList.remove('hidden');
+            actGrid.classList.remove('single');
+            saveBtn.className = 'act-btn secondary';
+          } else {
+            callBtn.classList.add('hidden');
+            actGrid.classList.add('single');
+            saveBtn.className = 'act-btn primary';
+          }
+        } else {
+          scBox.classList.add('hidden');
+          callBtn.classList.add('hidden');
+          actGrid.classList.add('single');
+          saveBtn.className = 'act-btn primary';
+        }
+
+        // 3-Tier Compare
+        var t3Card = document.getElementById('tierCompareCard');
+        var t3List = document.getElementById('tierCompareList');
+        if (Array.isArray(d.t3) && d.t3.length >= 2) {
+          t3Card.classList.remove('hidden');
+          t3List.innerHTML = d.t3.map(function (row) {
+            var badge = row[0] || '';
+            var spec = row[1] || '';
+            var price = row[2] || 0;
+            var sel = Boolean(row[3]);
+            return (
+              '<div class="tier-item' + (sel ? ' is-selected' : '') + '">' +
+                '<div class="tier-left">' +
+                  '<span class="tier-badge-line">' + escapeHtml(badge) + (sel ? ' · 현재 선택' : '') + '</span>' +
+                  '<span class="tier-spec-line">' + escapeHtml(spec) + '</span>' +
+                '</div>' +
+                '<span class="tier-price-line tnum">' + fmtKRW(price) + '</span>' +
+              '</div>'
+            );
+          }).join('');
+        } else {
+          t3Card.classList.add('hidden');
+        }
+
+        // Rx Lines
+        var isSplit = Number(d.sp) === 1 && Array.isArray(d.os);
+        document.getElementById('rxModeBadge').textContent = isSplit ? '좌·우 분리 처방' : '양안 처방';
+        var rxHtml = '';
+        if (isSplit) {
+          rxHtml += '<div class="rx-line"><span class="rx-eye-tag">우안 OD</span><span class="tnum">' + escapeHtml(fmtEyeTuple(d.od)) + '</span></div>';
+          rxHtml += '<div class="rx-line"><span class="rx-eye-tag">좌안 OS</span><span class="tnum">' + escapeHtml(fmtEyeTuple(d.os)) + '</span></div>';
+        } else {
+          rxHtml += '<div class="rx-line"><span class="rx-eye-tag">양안 OU</span><span class="tnum">' + escapeHtml(fmtEyeTuple(d.od)) + '</span></div>';
+        }
+        if (Number(d.ad) >= 0.75) {
+          var corrTxt = d.cr ? (' · 누진대 ' + d.cr + 'mm') : '';
+          rxHtml += '<div class="rx-line"><span class="rx-eye-tag">가입도</span><span class="tnum">ADD +' + Number(d.ad).toFixed(2) + ' D' + escapeHtml(corrTxt) + '</span></div>';
+        }
+        document.getElementById('rxLinesBox').innerHTML = rxHtml;
+
+        var fRows = [];
+        if (d.fr) fRows.push('<div class="spec-row"><span class="spec-k">안경테 규격</span><span class="spec-v tnum">' + escapeHtml(d.fr) + '</span></div>');
+        if (d.pd) fRows.push('<div class="spec-row"><span class="spec-k">동공거리 (PD)</span><span class="spec-v tnum">' + Number(d.pd).toFixed(1) + ' mm</span></div>');
+        if (Array.isArray(d.oh) && d.oh.length === 2 && d.oh[0] !== null) {
+          fRows.push('<div class="spec-row"><span class="spec-k">실측 초점높이 (OH)</span><span class="spec-v tnum">우 ' + Number(d.oh[0]).toFixed(1) + ' / 좌 ' + Number(d.oh[1]).toFixed(1) + ' mm</span></div>');
+        }
+        document.getElementById('frameSpecList').innerHTML = fRows.join('');
+      }
+
+      function renderPNGAndSave() {
+        if (!activePayload) return;
+        var d = activePayload;
+        var hasT3 = Array.isArray(d.t3) && d.t3.length >= 2;
+        var W = 1080, H = hasT3 ? 1480 : 1220;
+        var c = document.createElement('canvas');
+        c.width = W; c.height = H;
+        var ctx = c.getContext('2d');
+
+        ctx.fillStyle = '#FAF9F6';
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.fillStyle = '#132A22';
+        ctx.fillRect(0, 0, W, 186);
+
+        ctx.fillStyle = 'rgba(246, 244, 238, 0.68)';
+        ctx.font = '600 18px ui-monospace, SFMono-Regular, Menlo, monospace';
+        ctx.fillText('DIOPTA  ·  OPTICAL LENS DESIGN BRIEFING', 64, 58);
+
+        var storeName = (d.sn && String(d.sn).trim()) ? String(d.sn).trim() : '디옵터 맞춤 렌즈 설계표';
+        ctx.fillStyle = '#F6F4EE';
+        ctx.font = '700 40px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+        ctx.fillText(storeName, 64, 114);
+
+        var clientLabel = ((d.cn && String(d.cn).trim()) ? (String(d.cn).trim() + ' 고객님') : '방문 고객님') + (d.dt ? ('  ·  ' + d.dt) : '');
+        ctx.fillStyle = 'rgba(246, 244, 238, 0.84)';
+        ctx.font = '500 22px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+        ctx.fillText(clientLabel, 64, 154);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#F6F4EE';
+        ctx.font = '700 52px Georgia, serif';
+        ctx.fillText('d°', W - 64, 120);
+        ctx.textAlign = 'left';
+
+        function drawRoundBox(x, y, w, h, r, fill, stroke, lw) {
+          ctx.beginPath();
+          if (ctx.roundRect) ctx.roundRect(x, y, w, h, r);
+          else ctx.rect(x, y, w, h);
+          ctx.fillStyle = fill;
+          ctx.fill();
+          if (stroke) {
+            ctx.strokeStyle = stroke;
+            ctx.lineWidth = lw || 2;
+            ctx.stroke();
+          }
+        }
+
+        // Box 1: Rx & Frame
+        drawRoundBox(56, 222, W - 112, 210, 18, '#FFFFFF', '#E4E2DC', 2);
+        ctx.fillStyle = '#66706A';
+        ctx.font = '700 19px -apple-system, sans-serif';
+        ctx.fillText('처방 도수 (RX)', 88, 266);
+        ctx.fillText('안경테 · 계측 규격', 600, 266);
+
+        var isSplit = Number(d.sp) === 1 && Array.isArray(d.os);
+        ctx.fillStyle = '#1D2622';
+        if (isSplit) {
+          ctx.font = '700 24px ui-monospace, SFMono-Regular, monospace';
+          ctx.fillText('우안 OD  ' + fmtEyeTuple(d.od), 88, 310);
+          ctx.fillText('좌안 OS  ' + fmtEyeTuple(d.os), 88, 348);
+        } else {
+          ctx.font = '700 30px ui-monospace, SFMono-Regular, monospace';
+          ctx.fillText(fmtEyeTuple(d.od), 88, 322);
+        }
+        if (Number(d.ad) >= 0.75) {
+          ctx.fillStyle = '#164A39';
+          ctx.font = '600 21px -apple-system, sans-serif';
+          ctx.fillText('누진 가입도 ADD +' + Number(d.ad).toFixed(2) + 'D' + (d.cr ? (' (누진대 ' + d.cr + 'mm)') : ''), 88, 392);
+        }
+
+        ctx.fillStyle = '#1D2622';
+        ctx.font = '600 26px -apple-system, sans-serif';
+        ctx.fillText(d.fr || '표준 안경테', 600, 312);
+        ctx.fillStyle = '#45524C';
+        ctx.font = '500 21px -apple-system, sans-serif';
+        var pdLine = 'PD ' + Number(d.pd || 64).toFixed(1) + 'mm';
+        if (Array.isArray(d.oh) && d.oh.length === 2 && d.oh[0] !== null) {
+          pdLine += '  ·  OH ' + Number(d.oh[0]).toFixed(1) + '/' + Number(d.oh[1]).toFixed(1) + 'mm';
+        }
+        ctx.fillText(pdLine, 600, 354);
+
+        // Box 2: Selected Package
+        drawRoundBox(56, 460, W - 112, 300, 18, '#FFFFFF', '#1E4D3E', 3);
+        ctx.fillStyle = '#164A39';
+        ctx.font = '700 20px -apple-system, sans-serif';
+        ctx.fillText(d.bg || '상담 선택 렌즈 설계', 88, 506);
+
+        ctx.fillStyle = '#1D2622';
+        ctx.font = '700 42px -apple-system, sans-serif';
+        ctx.fillText(d.ls || '1.67 비구면', 88, 566);
+
+        ctx.fillStyle = '#45524C';
+        ctx.font = '500 24px -apple-system, sans-serif';
+        ctx.fillText('코팅 · 옵션: ' + (d.ct || 'UV차단 · 기본 멀티 발수'), 88, 612);
+        ctx.fillText('설계 특징: ' + (d.mt || '표준 슬림 광학 설계'), 88, 652);
+
+        ctx.fillStyle = '#66706A';
+        ctx.font = '700 23px -apple-system, sans-serif';
+        ctx.fillText('안내 견적', 88, 718);
+
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#1E4D3E';
+        ctx.font = '800 44px -apple-system, sans-serif';
+        ctx.fillText(fmtKRW(d.pr || 0), W - 88, 722);
+        ctx.textAlign = 'left';
+
+        var nextY = 790;
+        if (hasT3) {
+          drawRoundBox(56, nextY, W - 112, 240, 18, '#FFFFFF', '#E4E2DC', 2);
+          ctx.fillStyle = '#66706A';
+          ctx.font = '700 19px -apple-system, sans-serif';
+          ctx.fillText('등급별 설계 · 견적 비교', 88, nextY + 42);
+          d.t3.slice(0, 3).forEach(function (row, idx) {
+            var ry = nextY + 90 + idx * 54;
+            var sel = Boolean(row[3]);
+            ctx.fillStyle = sel ? '#164A39' : '#45524C';
+            ctx.font = (sel ? '700' : '500') + ' 23px -apple-system, sans-serif';
+            ctx.fillText((sel ? '● ' : '○ ') + (row[0] || '') + '  ·  ' + (row[1] || ''), 88, ry);
+            ctx.textAlign = 'right';
+            ctx.fillText(fmtKRW(row[2] || 0), W - 88, ry);
+            ctx.textAlign = 'left';
+          });
+          nextY += 272;
+        }
+
+        if (d.sc && String(d.sc).trim()) {
+          ctx.fillStyle = '#1D2622';
+          ctx.font = '600 22px -apple-system, sans-serif';
+          ctx.fillText('매장 안내: ' + String(d.sc).trim(), 64, nextY + 26);
+          nextY += 52;
+        }
+
+        ctx.fillStyle = '#66706A';
+        ctx.font = '400 18px -apple-system, sans-serif';
+        ctx.fillText('※ 본 결과는 표준 생지 기준 비교 시뮬레이션이며, 프레임·림 홈 및 소재 가공방식(산각·면치기),', 64, H - 68);
+        ctx.fillText('   상용시선에 따른 초점 위치, 브랜드별 제품 설계에 따라 실제 결과는 달라질 수 있습니다.', 64, H - 40);
+
+        var fname = '디옵터_렌즈설계표_' + (d.cn ? String(d.cn).trim() : '고객용') + '.png';
+        if (c.toBlob) {
+          c.toBlob(function (blob) {
+            if (!blob) return;
+            var blobUrl = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = blobUrl;
+            a.download = fname;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(function () { URL.revokeObjectURL(blobUrl); }, 2500);
+            showToast('설계표 이미지를 다운로드했습니다');
+          }, 'image/png');
+        } else {
+          var a = document.createElement('a');
+          a.href = c.toDataURL('image/png');
+          a.download = fname;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          showToast('설계표 이미지를 다운로드했습니다');
+        }
+      }
+
+      function parseHashAndRender() {
+        var raw = (window.location.hash || '').replace(/^#/, '').trim();
+        if (!raw) {
+          document.getElementById('quoteContentWrap').classList.add('hidden');
+          document.getElementById('emptyStateCard').classList.remove('hidden');
+          return;
+        }
+        try {
+          var token = raw;
+          if (raw.indexOf('q=') >= 0) token = raw.slice(raw.indexOf('q=') + 2).split('&')[0];
+          else if (raw.indexOf('d=') >= 0) token = raw.slice(raw.indexOf('d=') + 2).split('&')[0];
+          var jsonStr = decodeBase64UrlUTF8(decodeURIComponent(token));
+          var parsed = expandCompactPayload(JSON.parse(jsonStr));
+          if (parsed && typeof parsed === 'object' && parsed.v) {
+            renderPayload(parsed);
+            return;
+          }
+        } catch (err) {}
+        document.getElementById('quoteContentWrap').classList.add('hidden');
+        document.getElementById('emptyStateCard').classList.remove('hidden');
+      }
+
+      document.getElementById('saveImageBtn').addEventListener('click', renderPNGAndSave);
+      document.getElementById('loadSampleBtn').addEventListener('click', function () {
+        renderPayload({
+          v: 1,
+          sn: '무실옵틱 하우스',
+          sc: '033-742-0000 · 지하 1층 무료주차 · 피팅 무상보증',
+          cn: '김민준',
+          dt: '2026.12.30',
+          sp: 1,
+          od: [-6.25, -1.75, 90],
+          os: [-2.25, -0.50, 180],
+          fr: '50ㅁ19 · 메탈테',
+          pd: 64.0,
+          oh: [18.5, 18.0],
+          bg: '매장 권장 밸런스',
+          ls: '1.67 양면비구면',
+          ct: '블루라이트 차단 · 초발수 방오',
+          mt: '1.56 기본 대비 약 31% 슬림 · 양안 두께 밸런스 보정',
+          pr: 168000,
+          t3: [
+            ['국산 실속 기본형', '1.60 비구면', 92000, false],
+            ['매장 권장 밸런스', '1.67 양면비구면', 168000, true],
+            ['프리미엄 초박형 설계', '1.74 양면비구면', 236000, false]
+          ]
+        });
+      });
+
+      window.addEventListener('hashchange', parseHashAndRender);
+      parseHashAndRender();
+    })();
+  </script>
+</body>
+</html>
